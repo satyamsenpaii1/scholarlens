@@ -1,0 +1,15 @@
+﻿# Virtual environment
+.venv/
+
+# Secrets (API Keys)
+.env
+
+# Vector database (rebuilt by running ingest)
+chroma_db/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Personal PDFs
+data/*.pdf
